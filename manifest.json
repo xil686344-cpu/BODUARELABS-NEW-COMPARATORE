@@ -1,0 +1,15 @@
+{
+ "name": "★ Comparatore",
+ "short_name": "Comparatore",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#0369A1",
+ "theme_color": "#0369A1",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
